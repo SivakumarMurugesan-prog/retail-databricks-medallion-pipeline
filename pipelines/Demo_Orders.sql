@@ -6,7 +6,6 @@
 -- Description:
 -- SQL-based transformations and analytics logic
 -- using Delta Lake tables in Databricks.
---
 -- ============================================================
 
 --CREATE BRONZE ORDER TABLE FOR PIPELINE 1 DEMO
